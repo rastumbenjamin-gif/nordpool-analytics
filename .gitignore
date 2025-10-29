@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data outputs
+prices_out/
+dashboard_out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys
+.env
+.env.local
+
